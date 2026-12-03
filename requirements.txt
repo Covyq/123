@@ -1,5 +1,0 @@
-py-cord
-peewee
-python-dotenv
-aiohttp
-PyNaCl
